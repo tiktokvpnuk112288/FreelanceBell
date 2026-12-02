@@ -6,12 +6,30 @@
     <uses-permission android:name="android.permission.WAKE_LOCK" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+        </intent>
+        <package android:name="com.fiverr.fiverr" />
+        <package android:name="com.upwork.android.apps.main" />
+        <package android:name="com.freelancer.android.messenger" />
+        <package android:name="com.instagram.android" />
+        <package android:name="com.facebook.katana" />
+        <package android:name="com.facebook.orca" />
+        <package android:name="com.zhiliaoapp.musically" />
+        <package android:name="com.twitter.android" />
+        <package android:name="com.snapchat.android" />
+        <package android:name="com:whatsapp" />
+    </queries>
 
     <application
         android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher"
         android:label="Freelance Bell Control"
-        android:theme="@style/Theme.Material3.DayNight"> android:icon="@mipmap/ic_launcher"
-android:roundIcon="@mipmap/ic_launcher"
+        android:theme="@style/Theme.Material3.DayNight">
 
         <activity
             android:name=".MainActivity"
